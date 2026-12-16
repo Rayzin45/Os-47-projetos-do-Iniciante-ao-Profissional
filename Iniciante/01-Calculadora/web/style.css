@@ -1,0 +1,111 @@
+body {
+    background-color: #ffffff;
+    color: #ffffff;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculadora {
+    background-color: #000000;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    box-sizing: border-box;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+button:hover {
+    filter: brightness(1.2);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button {
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                filter 0.2s ease;
+}
+
+#titulo {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 20px;
+}
+
+
+#visor {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    height: 50px;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.teclado,
+.operadores,
+.controles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+
+.numero0 {
+    display: grid;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto; 
+}
+
+
+
+.numero {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.decimal{
+    background-color: #ff6600;
+    color: #ffffff;
+    }
+
+.operador {
+    background-color: #ff6600;
+    color: #ffffff;
+}
+
+.controles button {
+    background-color: #666666;
+    color: #ffffff;
+}
+
+@media (max-width: 400px) {
+    #titulo {
+        font-size: 26px;
+    }
+
+    button {
+        font-size: 18px;
+    }
+}
