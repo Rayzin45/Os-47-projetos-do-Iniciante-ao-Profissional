@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora Web</title>
+</head>
+<body>
+    <main class="calculadora">
+        <h1 id="titulo">Calculadora Web</h1>
+        
+        <input type="text" id="visor" value="0" aria-label="Visor da calculadora" readonly>
+
+        <div class="teclado">
+            <button type="button" class="numero" data-value="1">1</button>
+            <button type="button" class="numero" data-value="2">2</button>
+            <button type="button" class="numero" data-value="3">3</button>
+            <button type="button" class="numero" data-value="4">4</button>
+            <button type="button" class="numero" data-value="5">5</button>
+            <button type="button" class="numero" data-value="6">6</button>
+            <button type="button" class="numero" data-value="7">7</button>
+            <button type="button" class="numero" data-value="8">8</button>
+            <button type="button" class="numero" data-value="9">9</button>
+        </div>
+
+        <div class="numero0">
+            <button type="button" class="numero" data-value="0">0</button>
+        </div>
+
+        <div class="operadores">
+            <button type="button" class="numero decimal" data-value=".">.</button>
+            <button type="button" class="operador" data-value="+">+</button>
+            <button type="button" class="operador" data-value="-">-</button>
+            <button type="button" class="operador" data-value="*">*</button>
+            <button type="button" class="operador" data-value="/">/</button>
+            <button type="button" class="operador" data-value="%">%</button>
+        </div>
+        
+        <div class="controles">
+            <button type="button" class="controle" data-action="limpar">C</button>
+            <button type="button" class="controle" data-action="apagar">DEL</button>
+            <button type="button" class="controle" data-action="calcular">=</button>
+        </div>
+
+        <script type="module" src="app.js"></script>
+
+    </main>
+    
+</body>
+</html>
